@@ -28,13 +28,7 @@ Beyond engineering, I focus on applying probability and statistics to noisy, hig
 
 ---
 
-**[University](https://github.com/imang212/University_Work)** - Archive with brief description of my coursework and seminar papers done at University.
-
----
-
 ### Looking for
 I am defending my Bachelor's thesis in January 2027 and am open to **junior, graduate, or trainee roles** in **Backend, Data Engineering, Platform, or Edge AI** (starting early 2027), where I can build scalable data pipelines and reliable real-time systems. I am targeting English-speaking engineering teams and am open to relocation within the EU (including Finland).
 
----
 
-[Email](mailto:pokloppatrik@gmail.com)
