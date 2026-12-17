@@ -4,7 +4,7 @@ I am a final-year Applied Informatics (Computer Science) student at Jan Evangeli
 ---
 
 ### Bachelor's Thesis (Submitted)
-- **[System for Traffic Monitoring and Analysis Using Computer Vision](https://github.com/imang212/Bachelor_Thesis)** *(Defense: January 2027)*
+- **[System for Traffic Monitoring and Analysis Using Computer Vision](https://github.com/imang212/Bachelor_Thesis)**
   - Designed and containerized a real-time pipeline for automated traffic monitoring.
   - **Tech Stack:** Raspberry Pi 5, Hailo-8 (26 TOPS), YOLO, GStreamer, MQTT, PostgreSQL, FastAPI, Docker.
   - **Focus:** Processing complex visual data with sub-second latency and reliable database persistence.
