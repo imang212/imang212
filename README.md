@@ -23,7 +23,7 @@ Beyond engineering, I focus on applying probability and statistics to noisy, hig
 - **Backend & Data:** FastAPI, Pandas, NumPy, SciPy, Streamlit, REST APIs, MQTT
 - **Databases & Storage:** PostgreSQL, DuckDB, Parquet, MariaDB
 - **Edge AI & Computer Vision:** Hailo-8 NPU, YOLO, GStreamer, Raspberry Pi
-- **AI Agents & Workflows:** AI Coding Agents, AI-Assisted Development (with automated testing & empirical validation)
+- **AI Agents & Workflows:** AI Coding Agents, MCPs, AI-Assisted Development (with automated testing & empirical validation)
 - **Infrastructure & Tools:** Linux (Advanced), Docker / Docker Compose, Git, CI/CD, Enterprise Networking & Security (CCNA)
 
 ---
